@@ -1,5 +1,6 @@
 ## 1
-![image](https://user-images.githubusercontent.com/19636045/29605782-1d6d6892-8827-11e7-8ba9-879f747ec676.png)
+![image](https://user-images.githubusercontent.com/19636045/29606028-e6cbeaa6-8827-11e7-82f6-91f0a2312150.png)
+
 Lucene 클래스가 더이상 필요하지 않아 지움.
 
 ## 2
