@@ -63,12 +63,11 @@ Elasticsearch에 기여하고 싶은 버그 수정이나 새로운 기능이 있
 
 4. 끌어 오기 요청 제출
 
-    Push your local changes to your forked copy of the repository and [submit a pull request](https://help.github.com/articles/using-pull-requests). 끌어 오기 요청에서 변경 한 내용을 요약 한 제목을 선택하고 본문에 변경 내용에 대한 자세한 정보를 제공하십시오. 또한 토론이 일어난 문제의 번호를 언급하십시오 (예 : "Closes # 123").
+    로컬 변경 사항을 포크 리포지토리 사본으로 푸시 하고 [끌어 오기 요청을 제출하십시오. ](https://help.github.com/articles/using-pull-requests). 끌어 오기 요청에서 변경 한 내용을 요약 한 제목을 선택하고 본문에 변경 내용에 대한 자세한 정보를 제공하십시오. 또한 토론이 일어난 문제의 번호를 언급하십시오 (예 : "Closes # 123").
 
 그럼 앉아서 기다려. 끌어 오기 요청에 대한 토론이있을 것이며 변경이 필요한 경우 끌어 오기 요청을 Elasticsearch에 병합하기 위해 함께 노력하고 싶습니다.
 
-일반적인 지침에 따라 공개적으로 공유 된 지점으로 푸시하지 마시기 바랍니다. 끌어 오기 요청을 연 후에는 지사를 공개적으로 공유하는 것으로 간주해야합니다. 억지로 밀어 넣는 대신 증분 커밋을 추가 할 수 있습니다. 이것은 일반적으로 귀하의 리뷰어에 쉽게됩니다. 마스터에서 변경 사항을 가져와야하는 경우 마스터를 지점에 병합 할 수 있습니다. 평론가가 장기 실행 끌어 오기 요청을 리베이스 (rebase)하도록 요청할 수 있습니다.이 경우 해당 요청에 대해 강제 밀어 넣기가 가능합니다. Note that squashing at the end of the review process should
-also not be done, that can be done when the pull request is [integrated
+일반적인 지침에 따라 공개적으로 공유 된 지점으로 푸시하지 마시기 바랍니다. 끌어 오기 요청을 연 후에는 지사를 공개적으로 공유하는 것으로 간주해야합니다. 억지로 밀어 넣는 대신 증분 커밋을 추가 할 수 있습니다. 이것은 일반적으로 귀하의 리뷰어에 쉽게됩니다. 마스터에서 변경 사항을 가져와야하는 경우 마스터를 지점에 병합 할 수 있습니다. 평론가가 장기 실행 끌어 오기 요청을 리베이스 (rebase)하도록 요청할 수 있습니다.이 경우 해당 요청에 대해 강제 밀어 넣기가 가능합니다. GitHub을 통해 pull 요청이 통합 될 때 수행 할 수있는 검토 프로세스의 마지막에 스쿼시가 수행되지 않아야합니다 .[integrated
 via GitHub](https://github.com/blog/2141-squash-your-commits).
 
 Elasticsearch 코드베이스에 기여
