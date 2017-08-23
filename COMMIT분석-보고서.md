@@ -1,7 +1,7 @@
 ## 1
-![image](https://user-images.githubusercontent.com/19636045/29606028-e6cbeaa6-8827-11e7-82f6-91f0a2312150.png)
+![image](https://user-images.githubusercontent.com/19636045/29606449-50eca208-8829-11e7-8044-65ca3e729deb.png)
 
-Lucene 클래스가 더이상 필요하지 않아 지움.
+sort enum에 있는 정보가 중복되어 sort enum을 지움.
 
 ## 2
 ![image](https://user-images.githubusercontent.com/31160822/29605611-7bbcd1cc-8826-11e7-93e8-224303ed0e06.png)
