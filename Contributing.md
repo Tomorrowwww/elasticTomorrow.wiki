@@ -2,12 +2,12 @@
 =============================
 Elasticsearch는 오픈 소스 프로젝트이며 우리는 지역 사회로부터 기여를 받고 싶습니다 - 당신! 튜토리얼 또는 블로그 게시물 작성, 문서 개선, 버그 보고서 및 기능 요청 제출 또는 Elasticsearch 자체에 통합 될 수있는 코드 작성 등 여러 가지 방법으로 기여할 수 있습니다.
 
-Bug reports
+버그 보고서
 -----------
 
-If you think you have found a bug in Elasticsearch, first make sure that you are testing against the [latest version of Elasticsearch](https://www.elastic.co/downloads/elasticsearch) - your issue may already have been fixed. If not, search our [issues list](https://github.com/elastic/elasticsearch/issues) on GitHub in case a similar issue has already been opened.
+Elasticsearch에서 버그를 발견했다고 생각되면 먼저 최신 버전의 Elasticsearch 에 대해 테스트하고 있는지 확인 하십시오. 문제는 이미 해결되었을 수 있습니다. 그렇지 않은 경우 비슷한 문제가 이미 발생한 경우 GitHub에서 문제 목록 을 검색하십시오 .
 
-It is very helpful if you can prepare a reproduction of the bug. In other words, provide a small test case which we can run to confirm your bug. It makes it easier to find the problem and to fix it. Test cases should be provided as `curl` commands which we can copy and paste into a terminal to run it locally, for example:
+버그 재현을 준비 할 수 있다면 매우 유용합니다. 다시 말해, 버그를 확인하기 위해 실행할 수있는 작은 테스트 케이스를 제공하십시오. 이를 통해 문제를 쉽게 찾고 수정할 수 있습니다. 테스트 케이스는 curl터미널에 복사하여 붙여 넣을 수있는 명령 으로 제공되어야합니다 . 예를 들면 다음과 같습니다.
 
 ```sh
 # delete the index
@@ -22,22 +22,21 @@ curl -XPUT localhost:9200/test/test/1 -d '{
 curl ....
 ```
 
-Provide as much information as you can. You may think that the problem lies with your query, when actually it depends on how your data is indexed. The easier it is for us to recreate your problem, the faster it is likely to be fixed.
+최대한 많은 정보를 제공하십시오. 실제로 데이터가 색인되는 방식에 따라 문제가 쿼리에 있다고 생각할 수 있습니다. 문제를 쉽게 재현 할 수 있으면 빠를 확률이 높아집니다.
 
-Feature requests
+기능 요청
 ----------------
 
-If you find yourself wishing for a feature that doesn't exist in Elasticsearch, you are probably not alone. There are bound to be others out there with similar needs. Many of the features that Elasticsearch has today have been added because our users saw the need.
-Open an issue on our [issues list](https://github.com/elastic/elasticsearch/issues) on GitHub which describes the feature you would like to see, why you need it, and how it should work.
 
-Contributing code and documentation changes
+자신이 Elasticsearch에없는 기능을 원한다면 아마 혼자가 아닙니다. 비슷한 요구가있는 다른 사람들도있을 수 밖에 없습니다. Elasticsearch가 현재 보유하고있는 많은 기능은 사용자가 필요로하기 때문에 추가되었습니다. GitHub 의 [문제목록](https://github.com/elastic/elasticsearch/issues) 에서 문제를 열어 보고 싶은 기능, 필요한 이유 및 문제 해결 방법을 설명합니다.
+
+기여한 코드 및 문서 변경
 -------------------------------------------
+Elasticsearch에 기여하고 싶은 버그 수정이나 새로운 기능이 있으면 먼저 해당 문제를 찾거나 열어보십시오. 무엇을하고 싶은지 이야기하십시오. 누군가가 이미 작업 중이거나 변경을 구현하기 전에 알아야 할 특정 문제가있을 수 있습니다.
 
-If you have a bugfix or new feature that you would like to contribute to Elasticsearch, please find or open an issue about it first. Talk about what you would like to do. It may be that somebody is already working on it, or that there are particular issues that you should know about before implementing the change.
+우리는 참여자들과 협력하여 코드 채택을 즐깁니다. 문제를 해결하는 데는 여러 가지 방법이 있으며 너무 많은 코드를 작성하기 전에 최선의 방법을 찾는 것이 중요합니다.
 
-We enjoy working with contributors to get their code accepted. There are many approaches to fixing a problem and it is important to find the best approach before writing too much code.
-
-The process for contributing to any of the [Elastic repositories](https://github.com/elastic/) is similar. Details for individual projects can be found below.
+[엘라스틱 저장소](https://github.com/elastic/) 에 기여하는 프로세스 는 비슷합니다. 개별 프로젝트에 대한 세부 사항은 아래에서 확인할 수 있습니다.
 
 ### Fork and clone the repository
 
