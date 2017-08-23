@@ -86,60 +86,40 @@ Elasticsearch 코드베이스에 기여
 
 **저장소:** [https://github.com/elastic/elasticsearch](https://github.com/elastic/elasticsearch)
 
-Make sure you have [Gradle](http://gradle.org) installed, as
-Elasticsearch uses it as its build system. radle은 성공적으로 빌드하려면 버전 3.3 이상이어야합니다.
+Elasticsearch를 빌드 시스템으로 사용하므로 Gradle이 설치되어 있는지 확인하십시오 . Gradle은 성공적으로 빌드하려면 버전 3.3 이상이어야합니다.
 
-Eclipse 및 IntelliJ IDE에서 개발을 지원합니다. For Eclipse, the
-minimum version that we support is [Eclipse Oxygen][eclipse] (version 4.7). For
-IntelliJ, the minimum version that we support is [IntelliJ 2017.2][intellij].
+Eclipse 및 IntelliJ IDE에서 개발을 지원합니다. Eclipse의 경우 우리가 지원하는 최소 버전은 Eclipse Oxygen (버전 4.7)입니다. IntelliJ의 경우 우리가 지원하는 최소 버전은 IntelliJ 2017.2 입니다.
 
-Eclipse users can automatically configure their IDE: `gradle eclipse`
-then `File: Import: Existing Projects into Workspace`. Select the
-option `Search for nested projects`. Additionally you will want to
-ensure that Eclipse is using 2048m of heap by modifying `eclipse.ini`
-accordingly to avoid GC overhead errors.
+이클립스 사용자는 자동으로 IDE를 구성 할 수 있습니다 gradle eclipse 후 File: Import: Existing Projects into Workspace. 옵션을 선택하십시오 Search for nested projects. 또한 eclipse.ini GC 오버 헤드 오류를 피하기 위해 Eclipse를 수정하여 2048m 힙을 사용하고 있는지 확인해야 합니다.
 
-IntelliJ users can automatically configure their IDE: `gradle idea`
-then `File->New Project From Existing Sources`. Point to the root of
-the source directory, select
-`Import project from external model->Gradle`, enable
-`Use auto-import`. Additionally, in order to run tests directly from 
-IDEA 2017.2 and above it is required to disable IDEA run launcher, 
-which can be achieved by adding `-Didea.no.launcher=true` 
-[JVM option](https://intellij-support.jetbrains.com/hc/en-us/articles/206544869-Configuring-JVM-options-and-platform-properties) 
+IntelliJ에 사용자는 자동으로 IDE를 구성 할 수 있습니다 gradle idea 후 File->New Project From Existing Sources. 소스 디렉토리의 루트에 포인트를 선택 Import project from external model->Gradle, 수 있습니다 Use auto-import. 또한 IDEA 2017.2 이상에서 직접 테스트를 실행하려면 IDEA 실행 시작 프로그램을 사용하지 않도록 설정해야합니다.이 실행 프로그램은 JVM 옵션 을 추가하여 수행 할 수 있습니다-Didea.no.launcher=true
 
-The Elasticsearch codebase makes heavy use of Java `assert`s and the
-test runner requires that assertions be enabled within the JVM. This
-can be accomplished by passing the flag `-ea` to the JVM on startup.
+Elasticsearch 코드베이스는 Java를 많이 사용 assert하며 테스트 실행자는 JVM에서 어설 션을 활성화해야합니다. 이는 -ea시작할 때 플래그 를 JVM에 전달하여 수행 할 수 있습니다 .
 
-For IntelliJ, go to
-`Run->Edit Configurations...->Defaults->JUnit->VM options` and input
-`-ea`.
+IntelliJ의 경우 이동하여 Run->Edit Configurations...->Defaults->JUnit->VM options입력하십시오 -ea.
 
-For Eclipse, go to `Preferences->Java->Installed JREs` and add `-ea` to
-`VM Arguments`.
-
+이클립스를 들어, 이동 Preferences->Java->Installed JREs및 추가 -ea에 VM Arguments.
 Please follow these formatting guidelines:
 
-* Java indent is 4 spaces
-* Line width is 140 characters
-* The rest is left to Java coding standards
-* Disable “auto-format on save” to prevent unnecessary format changes. This makes reviews much harder as it generates unnecessary formatting changes. If your IDE supports formatting only modified chunks that is fine to do.
-* Wildcard imports (`import foo.bar.baz.*`) are forbidden and will cause the build to fail. Please attempt to tame your IDE so it doesn't make them and please send a PR against this document with instructions for your IDE if it doesn't contain them.
- * Eclipse: `Preferences->Java->Code Style->Organize Imports`. There are two boxes labeled "`Number of (static )? imports needed for .*`". Set their values to 99999 or some other absurdly high value.
- * IntelliJ: `Preferences->Editor->Code Style->Java->Imports`. There are two configuration options: `Class count to use import with '*'` and `Names count to use static import with '*'`. Set their values to 99999 or some other absurdly high value.
-* Don't worry too much about import order. Try not to change it but don't worry about fighting your IDE to stop it from doing so.
+* Java 들여 쓰기는 4 공백입니다.
+* 선 너비는 140 자입니다.
+* 나머지는 Java 코딩 표준에 맡겨져 있습니다.
+* 불필요한 형식 변경을 방지하려면 "저장시 자동 포맷"을 비활성화하십시오. 이렇게하면 불필요한 형식이 변경되어 리뷰가 훨씬 어려워집니다. IDE가 수정 된 청크 만 포맷 할 수 있다면 괜찮습니다.
+* 와일드 카드 가져 오기 ( import foo.bar.baz.*)는 금지되어 빌드가 실패합니다. 귀하의 IDE가 그것을 만들지 못하도록 길들이려 시도하십시오. 귀하의 IDE가 포함되지 않은 경우 귀하의 IDE에 대한 지침과 함께이 문서에 대한 PR을 보내주십시오.
+ * Eclipse : Preferences->Java->Code Style->Organize Imports. " Number of (static )? imports needed for .*" 레이블이 붙은 두 개의 상자가 있습니다 . 그들의 가치를 99999 또는 다른 어리석은 높은 가치에 놓으십시오.
+ * IntelliJ : Preferences->Editor->Code Style->Java->Imports. 이 두 가지 구성 옵션은 다음과 같습니다 Class count to use import with '*'및 Names count to use static import with '*'. 그들의 가치를 99999 또는 다른 어리석은 높은 가치에 놓으십시오.
+* 수입 주문에 대해 너무 걱정하지 마십시오. 변경하지는 말고 IDE와의 싸움에 대해 걱정하지 마십시오.
 
-To create a distribution from the source, simply run:
+소스에서 배포판을 만들려면 다음을 실행하십시오. :
 
 ```sh
 cd elasticsearch/
 gradle assemble
 ```
 
-You will find the newly built packages under: `./distribution/(deb|rpm|tar|zip)/build/distributions/`.
+아래에서 새롭게 빌드 된 패키지를 찾을 수 있습니다: `./distribution/(deb|rpm|tar|zip)/build/distributions/`.
 
-Before submitting your changes, run the test suite to make sure that nothing is broken, with:
+변경 사항을 제출하기 전에 테스트 스위트를 실행하여 아무 것도 손상되지 않았는지 확인하십시오.:
 
 ```sh
 gradle check
