@@ -38,45 +38,36 @@ Elasticsearch에 기여하고 싶은 버그 수정이나 새로운 기능이 있
 
 [엘라스틱 저장소](https://github.com/elastic/) 에 기여하는 프로세스 는 비슷합니다. 개별 프로젝트에 대한 세부 사항은 아래에서 확인할 수 있습니다.
 
-### Fork and clone the repository
+### 저장소 포크 및 복제
 
-You will need to fork the main Elasticsearch code or documentation repository and clone it to your local machine. See
-[github help page](https://help.github.com/articles/fork-a-repo) for help.
+기본 Elasticsearch 코드 또는 문서 저장소를 포크하여 로컬 시스템에 복제해야합니다. 도움말 은 [github 도움말 페이지](https://help.github.com/articles/fork-a-repo) 를 참조하십시오 .
 
-Further instructions for specific projects are given below.
+특정 프로젝트에 대한 자세한 지침은 아래에 나와 있습니다.
 
-### Submitting your changes
+### 변경 사항 제출
 
-Once your changes and tests are ready to submit for review:
+변경 및 테스트가 검토를 위해 제출할 준비가되면 다음을 수행하십시오.
 
-1. Test your changes
+1. 변경 사항 테스트
 
-    Run the test suite to make sure that nothing is broken. See the
-[TESTING](TESTING.asciidoc) file for help running tests.
+    테스트 스위트를 실행하여 아무 것도 손상되지 않았는지 확인하십시오. 
+ 테스트 실행에 대한 도움말 은 [TESTING](TESTING.asciidoc) 파일을 참조하십시오 .
 
-2. Sign the Contributor License Agreement
+2. 제공자 사용권 계약에 서명하십시오
 
-    Please make sure you have signed our [Contributor License Agreement](https://www.elastic.co/contributor-agreement/). We are not asking you to assign copyright to us, but to give us the right to distribute your code without restriction. We ask this of all contributors in order to assure our users of the origin and continuing existence of the code. You only need to sign the CLA once.
+    [참여자 사용권 계약](https://www.elastic.co/contributor-agreement/)에 서명했는지 확인하십시오. 우리는 당신에게 저작권을 양도하는 것이 아니라 제한없이 귀하의 코드를 배포 할 권리를 우리에게 부여하고자합니다. 우리는 사용자에게 코드의 기원과 코드의 존속을 보장하기 위해 모든 기여자에게이 것을 요청합니다. CLA에 한 번만 서명하면됩니다.
 
-3. Rebase your changes
-
-    Update your local repository with the most recent code from the main Elasticsearch repository, and rebase your branch on top of the latest master branch. We prefer your initial changes to be squashed into a single commit. Later, if we ask you to make changes, add them as separate commits.  This makes them easier to review.  As a final step before merging we will either ask you to squash all commits yourself or we'll do it for you.
+3. 변경 사항을 Rebase하십시오.
+    주 Elasticsearch 저장소의 최신 코드로 로컬 저장소를 업데이트하고 최신 마스터 분기 맨 위에 분기를 리베이스하십시오. 초기 변경 사항을 단일 커밋으로 채우는 것이 좋습니다. 나중에 변경을 요청하면 별도 커밋으로 추가하십시오. 이렇게하면 검토하기가 더 쉽습니다. 병합하기 전에 마지막 단계로서 우리는 커밋을 모두 스쿼시하도록 요청하거나 직접 처리 할 것입니다.
 
 
-4. Submit a pull request
+4. 끌어 오기 요청 제출
 
-    Push your local changes to your forked copy of the repository and [submit a pull request](https://help.github.com/articles/using-pull-requests). In the pull request, choose a title which sums up the changes that you have made, and in the body provide more details about what your changes do. Also mention the number of the issue where discussion has taken place, eg "Closes #123".
+    Push your local changes to your forked copy of the repository and [submit a pull request](https://help.github.com/articles/using-pull-requests). 끌어 오기 요청에서 변경 한 내용을 요약 한 제목을 선택하고 본문에 변경 내용에 대한 자세한 정보를 제공하십시오. 또한 토론이 일어난 문제의 번호를 언급하십시오 (예 : "Closes # 123").
 
-Then sit back and wait. There will probably be discussion about the pull request and, if any changes are needed, we would love to work with you to get your pull request merged into Elasticsearch.
+그럼 앉아서 기다려. 끌어 오기 요청에 대한 토론이있을 것이며 변경이 필요한 경우 끌어 오기 요청을 Elasticsearch에 병합하기 위해 함께 노력하고 싶습니다.
 
-Please adhere to the general guideline that you should never force push
-to a publicly shared branch. Once you have opened your pull request, you
-should consider your branch publicly shared. Instead of force pushing
-you can just add incremental commits; this is generally easier on your
-reviewers. If you need to pick up changes from master, you can merge
-master into your branch. A reviewer might ask you to rebase a
-long-running pull request in which case force pushing is okay for that
-request. Note that squashing at the end of the review process should
+일반적인 지침에 따라 공개적으로 공유 된 지점으로 푸시하지 마시기 바랍니다. 끌어 오기 요청을 연 후에는 지사를 공개적으로 공유하는 것으로 간주해야합니다. 억지로 밀어 넣는 대신 증분 커밋을 추가 할 수 있습니다. 이것은 일반적으로 귀하의 리뷰어에 쉽게됩니다. 마스터에서 변경 사항을 가져와야하는 경우 마스터를 지점에 병합 할 수 있습니다. 평론가가 장기 실행 끌어 오기 요청을 리베이스 (rebase)하도록 요청할 수 있습니다.이 경우 해당 요청에 대해 강제 밀어 넣기가 가능합니다. Note that squashing at the end of the review process should
 also not be done, that can be done when the pull request is [integrated
 via GitHub](https://github.com/blog/2141-squash-your-commits).
 
