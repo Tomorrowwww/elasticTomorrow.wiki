@@ -117,31 +117,17 @@ gradle assemble
 gradle check
 ```
 
-Contributing as part of a class
+수업의 일환으로 기고하기
 -------------------------------
-In general Elasticsearch is happy to accept contributions that were created as
-part of a class but strongly advise against making the contribution as part of
-the class. So if you have code you wrote for a class feel free to submit it.
+일반적으로 Elasticsearch는 수업의 일환으로 만들어진 기부금을 기꺼이 받아 들일 만하지만 기부금을 수업의 일부로하지 말 것을 강력히 권고합니다. 따라서 수업을 위해 작성한 코드가 있으면 제출하십시오.
 
-Please, please, please do not assign contributing to Elasticsearch as part of a
-class. If you really want to assign writing code for Elasticsearch as an
-assignment then the code contributions should be made to your private clone and
-opening PRs against the primary Elasticsearch clone must be optional, fully
-voluntary, not for a grade, and without any deadlines.
+제발, 제발, 수업의 일환으로 Elasticsearch에 기여를 할당하지 마십시오. 정말로 Elasticsearch에 대한 쓰기 코드를 과제로 지정하려면 코드 복제물을 사설 복제물에 만들어야하며 기본 Elasticsearch 복제물에 대한 공개 PR은 선택적이어야하며, 자발적이어야하며, 학년을위한 것이 아니라 마감일이 없어야합니다.
 
-Because:
+때문에:
 
-* While the code review process is likely very educational, it can take wildly
-varying amounts of time depending on who is available, where the change is, and
-how deep the change is. There is no way to predict how long it will take unless
-we rush.
-* We do not rush reviews without a very, very good reason. Class deadlines
-aren't a good enough reason for us to rush reviews.
-* We deeply discourage opening a PR you don't intend to work through the entire
-code review process because it wastes our time.
-* We don't have the capacity to absorb an entire class full of new contributors,
-especially when they are unlikely to become long time contributors.
+* 코드 검토 프로세스는 매우 교육적 일 수 있지만 사용 가능한 사람, 변경 내용 및 변경 내용에 따라 크게 달라질 수 있습니다. 서두르지 않으면 얼마나 오래 걸릴지 예측할 수있는 방법이 없습니다.
+* 우리는 아주 좋은 이유없이 리뷰를 서두르지 않습니다. 수업 마감 시간은 리뷰를 서둘러야 할 충분한 이유가 아닙니다.
+* 우리는 시간 낭비 때문에 전체 코드 검토 프로세스를 통해 작업하지 않으려는 PR을 열지 마십시오.
+* 우리는 새로운 기여자들로 가득 찬 전체 수업을 흡수 할 수있는 역량이 없으며, 특히 오랜 시간 동안 기여하지 못했을 때 그렇습니다.
 
-Finally, we require that you run `gradle check` before submitting a
-non-documentation contribution. This is mentioned above, but it is worth
-repeating in this section because it has come up in this context.
+마지막으로 `gradle check`문서가 아닌 항목을 제출하기 전에 실행해야합니다 . 위에서 언급 한 바와 같지만이 절에서 반복 할 가치가 있습니다.
